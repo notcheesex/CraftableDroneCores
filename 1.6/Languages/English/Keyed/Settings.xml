@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CraftableDroneCores_SettingsCategory>Craftable Drone Cores</CraftableDroneCores_SettingsCategory>
+  <CraftableDroneCores_SettingsApplyAfterRestart>Changes are saved to mod settings and apply after restarting or reloading RimWorld.</CraftableDroneCores_SettingsApplyAfterRestart>
+  <CraftableDroneCores_EnableRecipeLabel>Enable drone core crafting recipe</CraftableDroneCores_EnableRecipeLabel>
+  <CraftableDroneCores_EnableRecipeTooltip>When disabled, the add-on recipe will be unavailable after restart or reload.</CraftableDroneCores_EnableRecipeTooltip>
+  <CraftableDroneCores_ResourceCostsHeader>Resource costs. Zero is allowed and will omit that ingredient after restart or reload.</CraftableDroneCores_ResourceCostsHeader>
+  <CraftableDroneCores_SteelLabel>Steel</CraftableDroneCores_SteelLabel>
+  <CraftableDroneCores_PlasteelLabel>Plasteel</CraftableDroneCores_PlasteelLabel>
+  <CraftableDroneCores_UraniumLabel>Uranium</CraftableDroneCores_UraniumLabel>
+  <CraftableDroneCores_IndustrialComponentsLabel>Industrial components</CraftableDroneCores_IndustrialComponentsLabel>
+  <CraftableDroneCores_AdvancedComponentsLabel>Advanced components</CraftableDroneCores_AdvancedComponentsLabel>
+  <CraftableDroneCores_ProductCountLabel>Drone cores per craft</CraftableDroneCores_ProductCountLabel>
+  <CraftableDroneCores_CraftingSkillLabel>Required crafting skill</CraftableDroneCores_CraftingSkillLabel>
+  <CraftableDroneCores_WorkAmountLabel>Work amount</CraftableDroneCores_WorkAmountLabel>
+  <CraftableDroneCores_ResearchRequirementsHeader>Research requirements</CraftableDroneCores_ResearchRequirementsHeader>
+  <CraftableDroneCores_RequireDronetechLabel>Require Drone Factory dronetech research</CraftableDroneCores_RequireDronetechLabel>
+  <CraftableDroneCores_RequireAdvancedFabricationLabel>Require advanced fabrication research</CraftableDroneCores_RequireAdvancedFabricationLabel>
+  <CraftableDroneCores_ResetDefaultsButton>Reset to defaults</CraftableDroneCores_ResetDefaultsButton>
+</LanguageData>
